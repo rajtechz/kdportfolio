@@ -1,0 +1,141 @@
+import type { SkillCategory } from "@/types";
+
+export const skillCategories: SkillCategory[] = [
+  {
+    id: "mobile-development",
+    title: "Mobile Development",
+    description:
+      "Core cross-platform engineering for production Android and iOS apps.",
+    iconName: "Smartphone",
+    skills: [
+      "React Native",
+      "Android",
+      "iOS",
+      "React Navigation",
+      "Cross-Platform Development",
+      "Native Modules",
+      "Reusable UI Components",
+    ],
+  },
+  {
+    id: "programming-languages",
+    title: "Programming Languages",
+    description:
+      "Strongly typed application logic and modern scripting foundations.",
+    iconName: "Code2",
+    skills: ["JavaScript ES6+", "TypeScript", "Python"],
+  },
+  {
+    id: "state-management-ui",
+    title: "State Management & UI",
+    description:
+      "Predictable state architectures and responsive component systems.",
+    iconName: "Layers",
+    skills: [
+      "Redux Toolkit",
+      "Redux Thunk",
+      "Redux Saga",
+      "Context API",
+      "React Hooks",
+      "React.js",
+      "HTML5",
+      "CSS3",
+      "Flexbox",
+      "JSX",
+    ],
+  },
+  {
+    id: "backend-apis",
+    title: "Backend & APIs",
+    description:
+      "Reliable client-server communication, real-time messaging, and data sync.",
+    iconName: "Server",
+    skills: [
+      "REST APIs",
+      "Axios",
+      "Node.js",
+      "Express.js",
+      "WebSocket",
+      "Socket.IO",
+    ],
+  },
+  {
+    id: "firebase-integrations",
+    title: "Firebase & Mobile Integrations",
+    description:
+      "Authentication, payments, push notifications, attribution, and monitoring.",
+    iconName: "Flame",
+    skills: [
+      "Firebase Authentication",
+      "FCM Push Notifications",
+      "Crashlytics",
+      "Firebase Analytics",
+      "Google Maps",
+      "Razorpay",
+      "Stripe",
+      "Deep Linking",
+      "AppsFlyer",
+      "Google AdMob",
+    ],
+  },
+  {
+    id: "performance-optimization",
+    title: "Performance Optimization",
+    description:
+      "Smooth 60fps scrolling, minimal re-renders, and efficient memory usage.",
+    iconName: "Gauge",
+    skills: [
+      "FlatList Optimization",
+      "Memoization",
+      "Lazy Loading",
+      "React.memo",
+      "useMemo",
+      "useCallback",
+      "Debugging",
+      "Efficient Rendering",
+    ],
+  },
+  {
+    id: "build-release-testing",
+    title: "Build, Release & Testing",
+    description:
+      "End-to-end CI/CD, signing, store submissions, and automated testing.",
+    iconName: "Rocket",
+    skills: [
+      "Xcode",
+      "Android Studio",
+      "Gradle",
+      "Fastlane",
+      "Google Play Console",
+      "App Store Connect",
+      "CI/CD",
+      "GitHub Actions",
+      "Jest",
+      "React Native Testing Library",
+      "Git",
+      "GitHub",
+      "Postman",
+      "Agile",
+      "Scrum",
+    ],
+  },
+  {
+    id: "generative-ai",
+    title: "Generative AI",
+    description:
+      "Additional hands-on learning in LLMs, RAG pipelines, and agentic workflows.",
+    iconName: "Sparkles",
+    skills: [
+      "LLMs",
+      "Prompt Engineering",
+      "OpenAI API",
+      "RAG",
+      "LangChain",
+      "LangGraph",
+      "AI Agents",
+      "Vector Embeddings",
+      "ChromaDB",
+      "FastAPI",
+    ],
+  },
+];

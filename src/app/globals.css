@@ -1,26 +1,145 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg-primary: #fdf7fa;
+  --bg-secondary: #ffffff;
+  --bg-tertiary: #fce7f3;
+  --text-primary: #1f121b;
+  --text-secondary: #5e4756;
+  --border-subtle: #f3d5e5;
+  --accent-violet: #db2777;
+  --accent-blue: #e11d48;
+  --accent-pink: #db2777;
+  --accent-rose: #f43f5e;
+  --hero-glass: rgba(255, 255, 255, 0.78);
+  --hero-card-border: rgba(219, 39, 119, 0.24);
+  --hero-grid: rgba(219, 39, 119, 0.07);
+  --hero-dot: rgba(219, 39, 119, 0.22);
+}
+
+.dark {
+  --bg-primary: #0b0811;
+  --bg-secondary: #15101e;
+  --bg-tertiary: #1f162b;
+  --text-primary: #fdf6fa;
+  --text-secondary: #b9a4b4;
+  --border-subtle: #2e2138;
+  --accent-violet: #f472b6;
+  --accent-blue: #fb7185;
+  --accent-pink: #f472b6;
+  --accent-rose: #fb7185;
+  --hero-glass: rgba(31, 16, 40, 0.62);
+  --hero-card-border: rgba(244, 114, 182, 0.28);
+  --hero-grid: rgba(244, 114, 182, 0.06);
+  --hero-dot: rgba(244, 114, 182, 0.24);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-background: var(--bg-primary);
+  --color-secondary: var(--bg-secondary);
+  --color-tertiary: var(--bg-tertiary);
+  --color-foreground: var(--text-primary);
+  --color-muted: var(--text-secondary);
+  --color-border-subtle: var(--border-subtle);
+  --color-accent-violet: var(--accent-violet);
+  --color-accent-blue: var(--accent-blue);
+  --color-accent-pink: var(--accent-pink);
+  --color-accent-rose: var(--accent-rose);
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", "SF Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Reference-inspired masked grid + scattered dots */
+.bg-hero-grid {
+  background-image:
+    linear-gradient(var(--hero-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--hero-grid) 1px, transparent 1px),
+    radial-gradient(circle at 57% 18%, var(--hero-dot) 0 1.5px, transparent 2.5px),
+    radial-gradient(circle at 39% 54%, var(--hero-dot) 0 1.5px, transparent 2.5px);
+  background-position: 0 0, 0 0, 0 0, 18px 20px;
+  background-size: 54px 54px, 54px 54px, 96px 96px, 132px 132px;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 9% 88%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 9% 88%, transparent);
+}
+
+.bg-grid-pattern {
+  background-image:
+    linear-gradient(var(--hero-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--hero-grid) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Reference Animations */
+@keyframes statusPulse {
+  0% {
+    transform: scale(0.8);
+    opacity: 0.9;
+  }
+  100% {
+    transform: scale(2.1);
+    opacity: 0;
+  }
+}
+
+@keyframes floatCard {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-9px);
+  }
+}
+
+@keyframes floatTag {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+.animate-status-pulse {
+  animation: 1.8s ease-out infinite statusPulse;
+}
+
+.animate-float-card {
+  animation: 5s ease-in-out infinite floatCard;
+}
+
+.animate-float-tag {
+  animation: 4.8s ease-in-out infinite floatTag;
+}
+
+/* Accessible focus ring */
+:focus-visible {
+  outline: 2px solid var(--accent-pink);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-status-pulse,
+  .animate-float-card,
+  .animate-float-tag {
+    animation: none;
+  }
 }
