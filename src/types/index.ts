@@ -1,8 +1,8 @@
 export interface SocialLinks {
   email: string;
   phone: string;
-  github: string;
-  linkedin: string;
+  github?: string;
+  linkedin?: string;
 }
 
 export interface ProfileStat {
@@ -16,16 +16,18 @@ export interface EducationItem {
   branch: string;
   duration: string;
   institution: string;
-  affiliation: string;
+  location: string;
+  score?: string;
 }
 
 export interface ProfileData {
   name: string;
   title: string;
-  experienceYears: string;
   availability: string;
   location: string;
   resumePath: string;
+  resumeFileName: string;
+  portraitPath: string;
   social: SocialLinks;
   hero: {
     badge: string;
@@ -43,7 +45,7 @@ export interface ProfileData {
     teamValue: string[];
     careerFocus: string;
   };
-  education: EducationItem;
+  education: EducationItem[];
 }
 
 export interface ExperienceItem {
@@ -51,6 +53,7 @@ export interface ExperienceItem {
   company: string;
   role: string;
   duration: string;
+  location?: string;
   isCurrent?: boolean;
   techStack: string[];
   responsibilities: string[];
@@ -80,19 +83,8 @@ export interface SkillCategory {
     | "Code2"
     | "Layers"
     | "Server"
-    | "Flame"
-    | "Gauge"
-    | "Rocket"
-    | "Sparkles";
+    | "Database"
+    | "Wrench"
+    | "Gauge";
   skills: string[];
-}
-
-export interface CertificationItem {
-  id: string;
-  title: string;
-  platform: string;
-  duration: string;
-  date: string;
-  instructors: string[];
-  certificateUrl: string;
 }

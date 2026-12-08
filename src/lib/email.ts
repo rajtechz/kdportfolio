@@ -24,7 +24,7 @@ export async function sendContactEmail(
   const resend = new Resend(apiKey);
   const fromEmail =
     process.env.CONTACT_FROM_EMAIL || "Portfolio Contact <onboarding@resend.dev>";
-  const toEmail = process.env.CONTACT_TO_EMAIL || "engineer.zaiba@gmail.com";
+  const toEmail = process.env.CONTACT_TO_EMAIL || "sb17081999@gmail.com";
 
   try {
     const { error } = await resend.emails.send({

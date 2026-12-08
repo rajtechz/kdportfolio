@@ -19,7 +19,7 @@ export function ResumeButtons({
     <div className={cn("inline-flex flex-wrap items-center gap-2.5", className)}>
       <a
         href={resumeHref}
-        download="zaiba-alam-resume.pdf"
+        download={profileData.resumeFileName}
         className={cn(
           "inline-flex items-center justify-center gap-2 rounded-lg font-medium transition-all",
           variant === "compact"

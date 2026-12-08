@@ -19,8 +19,8 @@ export function ContactCTA() {
               </h2>
               <p className="text-base leading-relaxed text-muted">
                 I&apos;m always interested in connecting with teams building
-                meaningful digital products and exploring new React Native
-                development opportunities.
+                scalable web and mobile products and exploring Frontend or Full
+                Stack development opportunities.
               </p>
 
               <div className="flex flex-wrap items-center gap-3 pt-2">

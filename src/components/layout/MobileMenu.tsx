@@ -70,7 +70,7 @@ export function MobileMenu({ navItems }: { navItems: NavItem[] }) {
             <div className="mt-3 border-t border-border-subtle pt-3">
               <a
                 href={profileData.resumePath}
-                download="zaiba-alam-resume.pdf"
+                download={profileData.resumeFileName}
                 className="flex w-full items-center justify-center gap-2 rounded-lg bg-gradient-to-r from-accent-violet to-accent-blue px-4 py-2.5 text-sm font-medium text-white shadow-sm"
               >
                 <Download className="h-4 w-4" />

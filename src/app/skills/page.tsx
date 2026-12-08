@@ -7,7 +7,7 @@ import { ContactCTA } from "@/components/sections/ContactCTA";
 export const metadata: Metadata = {
   title: "Skills",
   description:
-    "Technical skills of Zaiba Alam across React Native, Android, iOS, TypeScript, Redux Toolkit, Firebase, CI/CD, Performance Optimization, and Generative AI.",
+    "Technical skills of Sonu Bharati across JavaScript, TypeScript, React.js, React Native, Redux, Tailwind CSS, Node.js, Express.js, and MongoDB.",
 };
 
 export default function SkillsPage() {
@@ -24,9 +24,8 @@ export default function SkillsPage() {
                 Technical Skills Dashboard
               </h1>
               <p className="max-w-2xl text-base text-muted sm:text-lg">
-                Organized across mobile engineering, state management, backend
-                integrations, release automation, and additional Generative AI
-                learning.
+                Organized across programming languages, frontend &amp; mobile
+                frameworks, backend APIs, MongoDB, tools, and core competencies.
               </p>
             </div>
           </Reveal>

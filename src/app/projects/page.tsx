@@ -11,17 +11,10 @@ import { ContactCTA } from "@/components/sections/ContactCTA";
 export const metadata: Metadata = {
   title: "Projects",
   description:
-    "Featured React Native mobile applications (Khush Pehno, Learning Saint, Vibgyor) and personal Generative AI learning projects by Zaiba Alam.",
+    "Production web and mobile projects built by Sonu Bharati: Meal Ji, Khushpehno, SceneZone, Vibgyor, and Learning Saint.",
 };
 
 export default function ProjectsPage() {
-  const productionProjects = projectsData.filter(
-    (project) => !project.isPersonalLearning
-  );
-  const learningProjects = projectsData.filter(
-    (project) => project.isPersonalLearning
-  );
-
   return (
     <>
       <section className="border-b border-border-subtle bg-grid-pattern">
@@ -35,8 +28,9 @@ export default function ProjectsPage() {
                 Projects &amp; Case Studies
               </h1>
               <p className="max-w-2xl text-base text-muted sm:text-lg">
-                Production cross-platform mobile applications built with React
-                Native, alongside personal Generative AI learning work.
+                Responsive web platforms and cross-platform React Native mobile
+                applications across food ordering, e-commerce, event booking,
+                social networking, and EdTech.
               </p>
             </div>
           </Reveal>
@@ -44,47 +38,13 @@ export default function ProjectsPage() {
       </section>
 
       <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-16 lg:px-8">
-        <div className="space-y-14">
-          <div className="space-y-6">
-            <div className="space-y-1">
-              <h2 className="text-2xl font-bold tracking-tight text-foreground">
-                Featured Mobile Applications
-              </h2>
-              <p className="text-sm text-muted">
-                Cross-platform Android &amp; iOS apps engineered with React
-                Native, TypeScript/JavaScript, Redux Toolkit, and Firebase.
-              </p>
-            </div>
-
-            <StaggerContainer className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-              {productionProjects.map((project) => (
-                <StaggerItem key={project.slug} className="h-full">
-                  <ProjectCard project={project} />
-                </StaggerItem>
-              ))}
-            </StaggerContainer>
-          </div>
-
-          <div className="space-y-6 border-t border-border-subtle pt-12">
-            <div className="space-y-1">
-              <h2 className="text-2xl font-bold tracking-tight text-foreground">
-                Personal Learning Project
-              </h2>
-              <p className="text-sm text-muted">
-                Independent hands-on exploration in Python and Generative AI
-                (separate from professional company experience).
-              </p>
-            </div>
-
-            <StaggerContainer className="grid gap-6 md:grid-cols-2">
-              {learningProjects.map((project) => (
-                <StaggerItem key={project.slug} className="h-full">
-                  <ProjectCard project={project} />
-                </StaggerItem>
-              ))}
-            </StaggerContainer>
-          </div>
-        </div>
+        <StaggerContainer className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          {projectsData.map((project) => (
+            <StaggerItem key={project.slug} className="h-full">
+              <ProjectCard project={project} />
+            </StaggerItem>
+          ))}
+        </StaggerContainer>
       </section>
 
       <ContactCTA />

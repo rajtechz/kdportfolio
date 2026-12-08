@@ -7,7 +7,7 @@ import { ContactCTA } from "@/components/sections/ContactCTA";
 export const metadata: Metadata = {
   title: "Experience",
   description:
-    "Professional career timeline of Zaiba Alam across 5 companies building production React Native Android and iOS applications.",
+    "Professional experience of Sonu Bharati building responsive websites and cross-platform mobile apps with React.js, React Native, Node.js, and MongoDB.",
 };
 
 export default function ExperiencePage() {
@@ -24,9 +24,8 @@ export default function ExperiencePage() {
                 Professional Experience
               </h1>
               <p className="max-w-2xl text-base text-muted sm:text-lg">
-                4+ years of hands-on React Native development across e-commerce,
-                fintech/merchant onboarding, real-time workflows, and social
-                applications.
+                Developing production web and cross-platform mobile applications
+                across food ordering, social networking, and e-commerce domains.
               </p>
             </div>
           </Reveal>

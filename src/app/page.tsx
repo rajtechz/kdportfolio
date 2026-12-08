@@ -11,7 +11,6 @@ import { ContactCTA } from "@/components/sections/ContactCTA";
 import { Reveal } from "@/components/ui/MotionPrimitives";
 
 export default function HomePage() {
-  const recentExperience = experienceData.slice(0, 2);
   const coreSkills = skillCategories.slice(0, 4);
 
   return (
@@ -29,25 +28,25 @@ export default function HomePage() {
                 Experience
               </span>
               <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
-                Recent Career Highlights
+                Professional Experience
               </h2>
               <p className="max-w-2xl text-base text-muted">
-                4+ years of production React Native engineering across 5
-                companies.
+                Building production web and cross-platform mobile applications
+                with React.js, React Native, Node.js, and MongoDB.
               </p>
             </div>
             <Link
               href="/experience"
               className="inline-flex items-center gap-1.5 text-sm font-semibold text-accent-violet transition-colors hover:text-accent-blue"
             >
-              <span>Full timeline (5 roles)</span>
+              <span>View experience details</span>
               <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
         </Reveal>
 
         <div className="mt-10">
-          <ExperienceTimeline items={recentExperience} />
+          <ExperienceTimeline items={experienceData} defaultExpandAll />
         </div>
       </section>
 
@@ -64,15 +63,15 @@ export default function HomePage() {
                   Core Engineering Capabilities
                 </h2>
                 <p className="max-w-2xl text-base text-muted">
-                  Focused on React Native, TypeScript, state management,
-                  Firebase integrations, and release engineering.
+                  Focused on React.js, React Native, TypeScript, Node.js,
+                  Express.js, and MongoDB.
                 </p>
               </div>
               <Link
                 href="/skills"
                 className="inline-flex items-center gap-1.5 text-sm font-semibold text-accent-violet transition-colors hover:text-accent-blue"
               >
-                <span>Explore all 8 categories</span>
+                <span>Explore all {skillCategories.length} categories</span>
                 <ArrowRight className="h-4 w-4" />
               </Link>
             </div>

@@ -1,27 +1,27 @@
 import Link from "next/link";
-import { ArrowRight, Code2, Cpu, Smartphone } from "lucide-react";
+import { ArrowRight, Code2, Layers, Smartphone } from "lucide-react";
 import { profileData } from "@/data/profile";
 import { Reveal } from "@/components/ui/MotionPrimitives";
 import { ResumeButtons } from "@/components/ui/ResumeButtons";
 
 const pillars = [
   {
-    icon: Smartphone,
-    title: "Cross-Platform Mobile",
-    description:
-      "Production Android & iOS applications built with React Native, TypeScript, and clean reusable component architecture.",
-  },
-  {
     icon: Code2,
-    title: "Integrations & Releases",
+    title: "Responsive Web Development",
     description:
-      "Razorpay, Stripe, Firebase Auth, FCM push notifications, Crashlytics, deep linking, AppsFlyer, and CI/CD store releases.",
+      "Modern React.js applications styled with Tailwind CSS, Material UI, and Bootstrap for seamless desktop and mobile experiences.",
   },
   {
-    icon: Cpu,
-    title: "Performance & AI Learning",
+    icon: Smartphone,
+    title: "Cross-Platform Mobile Apps",
     description:
-      "FlatList optimization, memoization, and API efficiency—complemented by hands-on learning in Python and Generative AI.",
+      "Production Android and iOS apps built with React Native, reusable UI components, navigation flows, and native toolchains.",
+  },
+  {
+    icon: Layers,
+    title: "MERN Stack & REST APIs",
+    description:
+      "Full-stack integrations with Node.js, Express.js, and MongoDB covering authentication, payments, order tracking, and real-time feeds.",
   },
 ];
 

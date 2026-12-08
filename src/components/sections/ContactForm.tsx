@@ -51,7 +51,7 @@ export function ContactForm() {
   const buildMailtoHref = (values: ContactFormValues) => {
     const subject = encodeURIComponent(values.subject);
     const body = encodeURIComponent(
-      `Hi Zaiba,\n\n${values.message}\n\nBest regards,\n${values.fullName}\n(${values.email})`
+      `Hi Sonu,\n\n${values.message}\n\nBest regards,\n${values.fullName}\n(${values.email})`
     );
     return `mailto:${profileData.social.email}?subject=${subject}&body=${body}`;
   };

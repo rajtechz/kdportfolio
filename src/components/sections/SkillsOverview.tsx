@@ -3,13 +3,12 @@
 import * as React from "react";
 import {
   Code2,
-  Flame,
+  Database,
   Gauge,
   Layers,
-  Rocket,
   Server,
   Smartphone,
-  Sparkles,
+  Wrench,
 } from "lucide-react";
 import type { SkillCategory } from "@/types";
 import { cn } from "@/lib/utils";
@@ -20,10 +19,9 @@ const iconMap = {
   Code2,
   Layers,
   Server,
-  Flame,
+  Database,
+  Wrench,
   Gauge,
-  Rocket,
-  Sparkles,
 };
 
 interface SkillsOverviewProps {
@@ -88,7 +86,6 @@ export function SkillsOverview({
       <div className="grid gap-5 md:grid-cols-2">
         {visibleCategories.map((category, index) => {
           const Icon = iconMap[category.iconName];
-          const isAI = category.id === "generative-ai";
 
           return (
             <Reveal key={category.id} delay={index * 0.04}>
@@ -96,14 +93,7 @@ export function SkillsOverview({
                 <div>
                   <div className="flex items-start justify-between gap-3">
                     <div className="flex items-center gap-3">
-                      <span
-                        className={cn(
-                          "flex h-10 w-10 items-center justify-center rounded-xl border",
-                          isAI
-                            ? "border-amber-500/30 bg-amber-500/10 text-amber-500"
-                            : "border-accent-violet/30 bg-accent-violet/10 text-accent-violet"
-                        )}
-                      >
+                      <span className="flex h-10 w-10 items-center justify-center rounded-xl border border-accent-violet/30 bg-accent-violet/10 text-accent-violet">
                         <Icon className="h-5 w-5" />
                       </span>
                       <div>
@@ -115,11 +105,6 @@ export function SkillsOverview({
                         </p>
                       </div>
                     </div>
-                    {isAI && (
-                      <span className="rounded-full border border-amber-500/30 bg-amber-500/10 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-amber-600 dark:text-amber-400">
-                        Additional Learning
-                      </span>
-                    )}
                   </div>
 
                   <p className="mt-3 text-sm text-muted">

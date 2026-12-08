@@ -9,7 +9,7 @@ import { Reveal } from "@/components/ui/MotionPrimitives";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Contact Zaiba Alam — Senior React Native Developer available for immediate joining. Reach out via form, email, phone, LinkedIn, or GitHub.",
+    "Contact Sonu Bharati — Frontend / Full Stack Developer. Reach out via form, email, or phone.",
 };
 
 export default function ContactPage() {
@@ -29,8 +29,8 @@ export default function ContactPage() {
               </h1>
               <p className="max-w-2xl text-base text-muted sm:text-lg">
                 I&apos;m always interested in connecting with teams building
-                meaningful digital products and exploring new development
-                opportunities.
+                scalable web and mobile products and exploring Frontend or Full
+                Stack opportunities.
               </p>
             </div>
           </Reveal>
@@ -74,35 +74,39 @@ export default function ContactPage() {
                     </div>
                   </a>
 
-                  <a
-                    href={social.linkedin}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center gap-3 rounded-xl border border-border-subtle bg-background/60 p-3.5 transition-colors hover:border-accent-violet/50"
-                  >
-                    <LinkedInIcon className="h-4 w-4 shrink-0 text-accent-blue" />
-                    <div>
-                      <div className="text-xs text-muted">LinkedIn</div>
-                      <div className="font-medium text-foreground">
-                        linkedin.com/in/zaiba-alam-527b5b376
+                  {social.linkedin && (
+                    <a
+                      href={social.linkedin}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center gap-3 rounded-xl border border-border-subtle bg-background/60 p-3.5 transition-colors hover:border-accent-violet/50"
+                    >
+                      <LinkedInIcon className="h-4 w-4 shrink-0 text-accent-blue" />
+                      <div>
+                        <div className="text-xs text-muted">LinkedIn</div>
+                        <div className="font-medium text-foreground">
+                          View Profile
+                        </div>
                       </div>
-                    </div>
-                  </a>
+                    </a>
+                  )}
 
-                  <a
-                    href={social.github}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center gap-3 rounded-xl border border-border-subtle bg-background/60 p-3.5 transition-colors hover:border-accent-violet/50"
-                  >
-                    <GitHubIcon className="h-4 w-4 shrink-0 text-foreground" />
-                    <div>
-                      <div className="text-xs text-muted">GitHub</div>
-                      <div className="font-medium text-foreground">
-                        github.com/zaiba1234
+                  {social.github && (
+                    <a
+                      href={social.github}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center gap-3 rounded-xl border border-border-subtle bg-background/60 p-3.5 transition-colors hover:border-accent-violet/50"
+                    >
+                      <GitHubIcon className="h-4 w-4 shrink-0 text-foreground" />
+                      <div>
+                        <div className="text-xs text-muted">GitHub</div>
+                        <div className="font-medium text-foreground">
+                          View Repositories
+                        </div>
                       </div>
-                    </div>
-                  </a>
+                    </a>
+                  )}
 
                   <div className="flex items-center gap-3 rounded-xl border border-border-subtle bg-background/60 p-3.5">
                     <MapPin className="h-4 w-4 shrink-0 text-emerald-500" />

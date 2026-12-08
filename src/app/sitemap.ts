@@ -3,7 +3,7 @@ import { projectsData } from "@/data/projects";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl =
-    process.env.NEXT_PUBLIC_SITE_URL || "https://zaiba-alam.vercel.app";
+    process.env.NEXT_PUBLIC_SITE_URL || "https://sonu-bharati.vercel.app";
 
   const staticRoutes = [
     "",
@@ -11,7 +11,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/experience",
     "/projects",
     "/skills",
-    "/ai",
     "/contact",
   ].map((route) => ({
     url: `${baseUrl}${route}`,

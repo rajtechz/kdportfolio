@@ -15,7 +15,7 @@ import { ContactCTA } from "@/components/sections/ContactCTA";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Learn about Zaiba Alam — Senior React Native Developer with 4+ years of experience building cross-platform Android and iOS applications.",
+    "Learn about Sonu Bharati — Frontend and Full Stack Developer experienced in React.js, React Native, TypeScript, and the MERN stack.",
 };
 
 export default function AboutPage() {
@@ -28,7 +28,7 @@ export default function AboutPage() {
           <Reveal>
             <div className="space-y-5">
               <span className="inline-flex items-center rounded-full border border-accent-violet/30 bg-accent-violet/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-accent-violet">
-                About Zaiba Alam
+                About {profileData.name}
               </span>
               <h1 className="text-3xl font-bold tracking-tight text-foreground sm:text-5xl">
                 {about.headline}
@@ -46,7 +46,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-5xl px-4 py-14 sm:px-6 sm:py-16 lg:px-8">
+      <section className="mx-auto max-w-5xl space-y-8 px-4 py-14 sm:px-6 sm:py-16 lg:px-8">
         <div className="grid gap-6 md:grid-cols-2">
           <Reveal>
             <div className="h-full rounded-2xl border border-border-subtle bg-secondary p-6">
@@ -100,38 +100,48 @@ export default function AboutPage() {
           </Reveal>
 
           <Reveal delay={0.15}>
-            <div className="flex h-full flex-col justify-between gap-6 rounded-2xl border border-border-subtle bg-secondary p-6">
-              <div>
-                <h2 className="flex items-center gap-2 text-lg font-bold text-foreground">
-                  <Compass className="h-5 w-5 text-accent-violet" />
-                  <span>Career Focus</span>
-                </h2>
-                <p className="mt-4 text-sm leading-relaxed text-muted">
-                  {about.careerFocus}
-                </p>
-              </div>
-
-              <div className="rounded-xl border border-border-subtle bg-background/70 p-4">
-                <h3 className="flex items-center gap-2 text-sm font-bold text-foreground">
-                  <GraduationCap className="h-4 w-4 text-accent-blue" />
-                  <span>Education</span>
-                </h3>
-                <div className="mt-2 space-y-1 text-sm">
-                  <p className="font-semibold text-foreground">
-                    {education.degree} — {education.branch}
-                  </p>
-                  <p className="text-muted">
-                    {education.institution} (Affiliated to{" "}
-                    {education.affiliation})
-                  </p>
-                  <p className="font-mono text-xs text-muted">
-                    {education.duration}
-                  </p>
-                </div>
-              </div>
+            <div className="h-full rounded-2xl border border-border-subtle bg-secondary p-6">
+              <h2 className="flex items-center gap-2 text-lg font-bold text-foreground">
+                <Compass className="h-5 w-5 text-accent-violet" />
+                <span>Career Focus</span>
+              </h2>
+              <p className="mt-4 text-sm leading-relaxed text-muted">
+                {about.careerFocus}
+              </p>
             </div>
           </Reveal>
         </div>
+
+        {/* Education */}
+        <Reveal delay={0.2}>
+          <div className="rounded-2xl border border-border-subtle bg-secondary p-6 sm:p-8">
+            <h2 className="flex items-center gap-2 text-xl font-bold text-foreground">
+              <GraduationCap className="h-5 w-5 text-accent-violet" />
+              <span>Education</span>
+            </h2>
+            <div className="mt-6 grid gap-4 md:grid-cols-3">
+              {education.map((edu) => (
+                <div
+                  key={`${edu.institution}-${edu.duration}`}
+                  className="rounded-xl border border-border-subtle bg-background/70 p-4"
+                >
+                  <div className="font-mono text-xs text-accent-violet">
+                    {edu.duration}
+                  </div>
+                  <h3 className="mt-1.5 text-sm font-bold text-foreground">
+                    {edu.degree}
+                  </h3>
+                  <p className="mt-0.5 text-xs font-medium text-foreground/85">
+                    {edu.branch}
+                    {edu.score ? ` — ${edu.score}` : ""}
+                  </p>
+                  <p className="mt-2 text-xs text-muted">{edu.institution}</p>
+                  <p className="text-[11px] text-muted/80">{edu.location}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </Reveal>
       </section>
 
       <ContactCTA />

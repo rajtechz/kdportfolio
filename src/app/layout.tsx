@@ -4,44 +4,44 @@ import { ThemeProvider } from "@/components/layout/ThemeProvider";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://zaiba-alam.vercel.app";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://sonu-bharati.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Zaiba Alam | Senior React Native Developer",
-    template: "%s | Zaiba Alam",
+    default: "Sonu Bharati | Frontend / Full Stack Developer",
+    template: "%s | Sonu Bharati",
   },
   description:
-    "Portfolio of Zaiba Alam, a Senior React Native Developer with 4+ years of experience building scalable, high-performance Android and iOS applications.",
+    "Portfolio of Sonu Bharati, a Frontend and Full Stack Developer experienced in React.js, React Native, TypeScript, and the MERN stack.",
   keywords: [
-    "Zaiba Alam",
-    "Senior React Native Developer",
-    "React Native Developer",
-    "Mobile App Developer",
-    "Android",
-    "iOS",
+    "Sonu Bharati",
+    "Frontend Developer",
+    "Full Stack Developer",
+    "React.js",
+    "React Native",
+    "MERN Stack",
     "TypeScript",
-    "Redux Toolkit",
-    "Firebase",
+    "Node.js",
+    "MongoDB",
     "India",
   ],
-  authors: [{ name: "Zaiba Alam" }],
-  creator: "Zaiba Alam",
+  authors: [{ name: "Sonu Bharati" }],
+  creator: "Sonu Bharati",
   openGraph: {
     type: "website",
     locale: "en_US",
     url: siteUrl,
-    siteName: "Zaiba Alam Portfolio",
-    title: "Zaiba Alam | Senior React Native Developer",
+    siteName: "Sonu Bharati Portfolio",
+    title: "Sonu Bharati | Frontend / Full Stack Developer",
     description:
-      "Senior React Native Developer with 4+ years of experience building scalable, high-performance Android and iOS applications.",
+      "Frontend and Full Stack Developer experienced in responsive web applications and cross-platform mobile apps with React.js, React Native, and MERN stack.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Zaiba Alam | Senior React Native Developer",
+    title: "Sonu Bharati | Frontend / Full Stack Developer",
     description:
-      "Senior React Native Developer with 4+ years of experience building scalable Android and iOS applications.",
+      "Frontend and Full Stack Developer experienced in React.js, React Native, TypeScript, and the MERN stack.",
   },
   robots: {
     index: true,

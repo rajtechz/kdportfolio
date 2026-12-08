@@ -2,7 +2,7 @@
 
 import * as React from "react";
 import Link from "next/link";
-import { ArrowUp, Mail, Smartphone } from "lucide-react";
+import { ArrowUp, Code2, Mail } from "lucide-react";
 import { GitHubIcon, LinkedInIcon } from "@/components/ui/BrandIcons";
 import { profileData } from "@/data/profile";
 
@@ -14,7 +14,6 @@ const footerLinks = [
   { label: "Experience", href: "/experience" },
   { label: "Projects", href: "/projects" },
   { label: "Skills", href: "/skills" },
-  { label: "AI & Learning", href: "/ai" },
   { label: "Contact", href: "/contact" },
 ];
 
@@ -39,7 +38,7 @@ export function Footer() {
               className="inline-flex items-center gap-2.5 text-base font-semibold text-foreground"
             >
               <span className="flex h-8 w-8 items-center justify-center rounded-lg border border-accent-violet/30 bg-accent-violet/10 text-accent-violet">
-                <Smartphone className="h-4 w-4" />
+                <Code2 className="h-4 w-4" />
               </span>
               <span>{profileData.name}</span>
             </Link>
@@ -47,9 +46,8 @@ export function Footer() {
               {profileData.title}
             </p>
             <p className="max-w-xs text-xs leading-relaxed text-muted">
-              4+ years of experience building scalable Android &amp; iOS
-              applications with React Native, TypeScript, Redux Toolkit, and
-              Firebase.
+              Building responsive web applications and cross-platform mobile
+              apps with React.js, React Native, TypeScript, and the MERN stack.
             </p>
           </div>
 
@@ -76,29 +74,33 @@ export function Footer() {
               Connect
             </h2>
             <div className="flex flex-wrap gap-2.5">
-              <a
-                href={profileData.social.github}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Zaiba Alam on GitHub"
-                className="inline-flex items-center gap-2 rounded-lg border border-border-subtle bg-secondary px-3 py-2 text-xs font-medium text-muted transition-colors hover:border-accent-violet/50 hover:text-foreground"
-              >
-                <GitHubIcon className="h-3.5 w-3.5" />
-                <span>GitHub</span>
-              </a>
-              <a
-                href={profileData.social.linkedin}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Zaiba Alam on LinkedIn"
-                className="inline-flex items-center gap-2 rounded-lg border border-border-subtle bg-secondary px-3 py-2 text-xs font-medium text-muted transition-colors hover:border-accent-violet/50 hover:text-foreground"
-              >
-                <LinkedInIcon className="h-3.5 w-3.5" />
-                <span>LinkedIn</span>
-              </a>
+              {profileData.social.github && (
+                <a
+                  href={profileData.social.github}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`${profileData.name} on GitHub`}
+                  className="inline-flex items-center gap-2 rounded-lg border border-border-subtle bg-secondary px-3 py-2 text-xs font-medium text-muted transition-colors hover:border-accent-violet/50 hover:text-foreground"
+                >
+                  <GitHubIcon className="h-3.5 w-3.5" />
+                  <span>GitHub</span>
+                </a>
+              )}
+              {profileData.social.linkedin && (
+                <a
+                  href={profileData.social.linkedin}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`${profileData.name} on LinkedIn`}
+                  className="inline-flex items-center gap-2 rounded-lg border border-border-subtle bg-secondary px-3 py-2 text-xs font-medium text-muted transition-colors hover:border-accent-violet/50 hover:text-foreground"
+                >
+                  <LinkedInIcon className="h-3.5 w-3.5" />
+                  <span>LinkedIn</span>
+                </a>
+              )}
               <a
                 href={`mailto:${profileData.social.email}`}
-                aria-label="Email Zaiba Alam"
+                aria-label={`Email ${profileData.name}`}
                 className="inline-flex items-center gap-2 rounded-lg border border-border-subtle bg-secondary px-3 py-2 text-xs font-medium text-muted transition-colors hover:border-accent-violet/50 hover:text-foreground"
               >
                 <Mail className="h-3.5 w-3.5" />

@@ -3,37 +3,37 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
-  --bg-primary: #fdf7fa;
+  --bg-primary: #f5faf8;
   --bg-secondary: #ffffff;
-  --bg-tertiary: #fce7f3;
-  --text-primary: #1f121b;
-  --text-secondary: #5e4756;
-  --border-subtle: #f3d5e5;
-  --accent-violet: #db2777;
-  --accent-blue: #e11d48;
-  --accent-pink: #db2777;
-  --accent-rose: #f43f5e;
-  --hero-glass: rgba(255, 255, 255, 0.78);
-  --hero-card-border: rgba(219, 39, 119, 0.24);
-  --hero-grid: rgba(219, 39, 119, 0.07);
-  --hero-dot: rgba(219, 39, 119, 0.22);
+  --bg-tertiary: #e6f4ee;
+  --text-primary: #0b1613;
+  --text-secondary: #445952;
+  --border-subtle: #d4e5dd;
+  --accent-violet: #059669;
+  --accent-blue: #0d9488;
+  --accent-pink: #059669;
+  --accent-rose: #0d9488;
+  --hero-glass: rgba(255, 255, 255, 0.8);
+  --hero-card-border: rgba(5, 150, 105, 0.24);
+  --hero-grid: rgba(5, 150, 105, 0.07);
+  --hero-dot: rgba(5, 150, 105, 0.24);
 }
 
 .dark {
-  --bg-primary: #0b0811;
-  --bg-secondary: #15101e;
-  --bg-tertiary: #1f162b;
-  --text-primary: #fdf6fa;
-  --text-secondary: #b9a4b4;
-  --border-subtle: #2e2138;
-  --accent-violet: #f472b6;
-  --accent-blue: #fb7185;
-  --accent-pink: #f472b6;
-  --accent-rose: #fb7185;
-  --hero-glass: rgba(31, 16, 40, 0.62);
-  --hero-card-border: rgba(244, 114, 182, 0.28);
-  --hero-grid: rgba(244, 114, 182, 0.06);
-  --hero-dot: rgba(244, 114, 182, 0.24);
+  --bg-primary: #070b0a;
+  --bg-secondary: #0e1614;
+  --bg-tertiary: #15221e;
+  --text-primary: #f4faf7;
+  --text-secondary: #98aea6;
+  --border-subtle: #1e2e28;
+  --accent-violet: #34d399;
+  --accent-blue: #2dd4bf;
+  --accent-pink: #34d399;
+  --accent-rose: #2dd4bf;
+  --hero-glass: rgba(14, 22, 20, 0.72);
+  --hero-card-border: rgba(52, 211, 153, 0.28);
+  --hero-grid: rgba(52, 211, 153, 0.06);
+  --hero-dot: rgba(52, 211, 153, 0.25);
 }
 
 @theme inline {
@@ -63,7 +63,7 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
-/* Reference-inspired masked grid + scattered dots */
+/* Masked grid + scattered dots */
 .bg-hero-grid {
   background-image:
     linear-gradient(var(--hero-grid) 1px, transparent 1px),
@@ -83,7 +83,7 @@ body {
   background-size: 48px 48px;
 }
 
-/* Reference Animations */
+/* Animations */
 @keyframes statusPulse {
   0% {
     transform: scale(0.8);
@@ -127,9 +127,8 @@ body {
   animation: 4.8s ease-in-out infinite floatTag;
 }
 
-/* Accessible focus ring */
 :focus-visible {
-  outline: 2px solid var(--accent-pink);
+  outline: 2px solid var(--accent-violet);
   outline-offset: 2px;
 }
 
