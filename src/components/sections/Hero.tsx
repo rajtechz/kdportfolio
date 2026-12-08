@@ -151,7 +151,7 @@ export function Hero() {
               alt="Zaiba Alam — Senior React Native Developer"
               fill
               priority
-              quality={100}
+              unoptimized
               sizes="(max-width: 1024px) 90vw, 440px"
               className="object-cover object-top contrast-[1.03] saturate-[1.04] transition-transform duration-700 scale-[1.03] group-hover:scale-[1.08]"
             />

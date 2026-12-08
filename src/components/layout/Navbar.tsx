@@ -34,7 +34,7 @@ export function Navbar() {
               src="/images/zaiba-alam-hd.jpg"
               alt="Zaiba Alam"
               fill
-              quality={100}
+              unoptimized
               sizes="40px"
               className="object-cover object-top"
             />
